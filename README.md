@@ -56,7 +56,6 @@ Device Batteries only reads battery levels from iCUE. It makes no internet conne
 
 ## Support
 - Report a bug or ask a question: open an **Issue** on this page (GitHub account needed)
-- Or email **support@murgz.net**
 
 ## Changelog
 **1.9.0** – Layout setting (Auto / Side by side / Stacked); tidier stacked layout; first public release.
